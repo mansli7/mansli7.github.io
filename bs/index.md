@@ -14,7 +14,7 @@ title: Bible Study Portal
   <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
     <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4">
       <p class="font-semibold text-slate-900 mb-1">1. Open the calendar</p>
-      <p class="text-sm text-slate-500 mb-0">Use the 2026 calendar as the default day-by-day reading path.</p>
+      <p class="text-sm text-slate-500 mb-0">Use the current-year calendar as the default day-by-day reading path.</p>
     </div>
     <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4">
       <p class="font-semibold text-slate-900 mb-1">2. Reflect with prompts</p>
@@ -33,7 +33,7 @@ title: Bible Study Portal
     <h2 style="margin-top:0;font-size:1.1rem;">Annual Reading Plan</h2>
     <p class="text-sm text-slate-500 leading-relaxed mb-4">Follow the full year reading schedule in calendar view or in the original weekly plan format.</p>
     <div class="flex gap-2 flex-wrap">
-      <a href="/bs/ar/2026-calendar" class="cta">Open Calendar →</a>
+      <a href="/bs/ar/2026-calendar" data-current-calendar class="cta">Open Calendar →</a>
       <a href="/bs/ar/" class="cta-outline">All Reading Plans</a>
     </div>
   </div>

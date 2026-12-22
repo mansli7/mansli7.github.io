@@ -23,8 +23,8 @@ title: Annual Reading Plans
       <p class="card-zh text-sm text-slate-600 leading-relaxed mb-0">月曆現在是主要入口：每日讀經、語言切換、快速提示，以及複習日對應的學習問題連結都集中在這裡。</p>
     </div>
     <div class="flex gap-2 flex-wrap">
-      <a href="2026-calendar" class="cta card-en">📅 Open Calendar →</a>
-      <a href="2026-calendar" class="cta card-zh">📅 打開月曆 →</a>
+      <a href="2026-calendar" data-current-calendar class="cta card-en">📅 Open Calendar →</a>
+      <a href="2026-calendar" data-current-calendar class="cta card-zh">📅 打開月曆 →</a>
       <a href="2027-calendar" class="cta-outline card-en">2027 Calendar</a>
       <a href="2027-calendar" class="cta-outline card-zh">2027 月曆</a>
       <a href="2028-calendar" class="cta-outline card-en">2028 Calendar</a>

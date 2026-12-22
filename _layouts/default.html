@@ -107,6 +107,16 @@
       }).observe(document.body, { childList: true, subtree: true });
     })();
 
+    (function() {
+      var currentYear = new Date().getFullYear();
+      var currentCalendar = document.querySelector('a[href$="/bs/ar/' + currentYear + '-calendar"]');
+      if (!currentCalendar) return;
+
+      document.querySelectorAll('[data-current-calendar]').forEach(function(link) {
+        link.setAttribute('href', currentCalendar.getAttribute('href'));
+      });
+    })();
+
     // Mobile menu toggle
     const navToggle = document.getElementById('navToggle');
     const mobileMenu = document.getElementById('mobileMenu');

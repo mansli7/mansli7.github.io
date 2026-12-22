@@ -46,7 +46,7 @@ title: Technology
   <p class="text-xs font-bold tracking-widest text-slate-400 uppercase mb-3">Related Areas</p>
   <div class="flex gap-2 flex-wrap">
     <a href="/downloads/" class="cta">Open Downloads</a>
-    <a href="/bs/ar/2026-calendar" class="cta-outline">See Calendar Output</a>
+    <a href="/bs/ar/2026-calendar" data-current-calendar class="cta-outline">See Calendar Output</a>
   </div>
 </div>
 

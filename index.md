@@ -54,8 +54,8 @@ title: Home
       </div>
     <p class="card-en text-sm text-slate-500 leading-relaxed mb-5">The main reading experience: one day at a time, with study-question access built into each card.</p>
     <p class="card-zh text-sm text-slate-500 leading-relaxed mb-5">這是主要讀經方式: 一天一張卡片，並直接連到對應的學習問題。</p>
-    <a href="/bs/ar/2026-calendar" class="cta card-en">Open Calendar →</a>
-    <a href="/bs/ar/2026-calendar" class="cta card-zh">打開月曆 →</a>
+    <a href="/bs/ar/2026-calendar" data-current-calendar class="cta card-en">Open Calendar →</a>
+    <a href="/bs/ar/2026-calendar" data-current-calendar class="cta card-zh">打開月曆 →</a>
   </div>
 
   <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">

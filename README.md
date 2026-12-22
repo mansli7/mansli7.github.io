@@ -8,7 +8,8 @@ Static Jekyll site for the Mansli7 Bible study portal.
 - Entry pages use a one-language-at-a-time experience controlled by shared language state.
 - Study-question book content remains split under `/bs/sq/en/` and `/bs/sq/zh/`.
 - Annual reading plan table pages remain split under `/bs/ar/2026-en` and `/bs/ar/2026-zh`.
-- The calendar page at `/bs/ar/2026-calendar` follows the shared site language preference.
+- Generic calendar links select the visitor's current year when that calendar is listed in the navigation, and retain their 2026 fallback otherwise.
+- Calendar pages such as `/bs/ar/2026-calendar` follow the shared site language preference.
 
 ## Language Switching
 

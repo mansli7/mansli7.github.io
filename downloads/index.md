@@ -37,7 +37,7 @@ title: Downloads
 		<p class="text-sm text-slate-500 leading-relaxed mb-4">Each book page provides a plain-text download button. This is the easiest way to save question sets for printing, sharing, or offline reading.</p>
 		<div class="flex gap-2 flex-wrap">
 			<a href="/bs/sq/" class="cta">Open Study Questions →</a>
-			<a href="/bs/ar/2026-calendar" class="cta-outline">Use with Calendar</a>
+			<a href="/bs/ar/2026-calendar" data-current-calendar class="cta-outline">Use with Calendar</a>
 		</div>
 	</div>
 	<div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
