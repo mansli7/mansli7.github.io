@@ -18,11 +18,21 @@ Genesis 1-4
 ---
 
 
-1. Can you remember on which day God created humans?
+1. How many days did God take to create the heavens and the earth? When did time begin?
 
-2. How were they created?
+2. What did God think of all that He had made? What did He bless?
 
-3. The Chinese translation of “greed” is 婪. Do you notice any connection between the structure of the word “婪” (two trees and one woman) and the origin of sin?
+3. On which day did God create mankind? How did He make Adam and Eve?
+
+4. Where did God put the man? What was his responsibility? What could he eat, and what could he not eat? What would happen if he disobeyed God? Who named all the living creatures?
+
+5. Who deceived Eve? What do you think was the most important factor that led her to eat the fruit God had forbidden?
+
+6. What was God's judgment on the serpent, Adam, and Eve? Where do you see that God still loved Adam and Eve?
+
+7. Why did Cain kill Abel? How did God punish Cain? Who took Abel's place? When did people begin to call on the name of the LORD?
+
+8. Who among Cain's descendants followed Cain's example? How can you tell?
 
 ---
 
