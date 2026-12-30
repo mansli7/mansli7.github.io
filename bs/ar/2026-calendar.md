@@ -94,7 +94,7 @@ title: 2026 Bible Reading Calendar
   var exactSqHref = readingPlan.exactSqHref;
   var sqCoverage = readingPlan.sqCoverage;
 
-  // Use shared prompt map from reading-plan data (populated in assets/js/reading-plan-2026.js)
+  // Use shared prompt map from reading-plan data (populated in assets/js/reading-plan.js)
   var hq = readingPlan.hq || {};
 
   // Helper: split long prompt text (or arrays) into discrete prompt strings.
